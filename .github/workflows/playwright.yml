@@ -4,6 +4,17 @@ on:
     branches: [ main, master ]
   pull_request:
     branches: [ main, master ]
+
+  workflow_dispatch:
+    inputs:
+      test_script:
+        description: Select test to execute
+        required: true
+        type: choice
+        options:
+          - regression
+          - webtest
+          - cucumberregression  
 jobs:
   test:
     timeout-minutes: 60
@@ -18,7 +29,7 @@ jobs:
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
     - name: Run Playwright tests
-      run: npx playwright test
+      run: npm run "${{ inputs.test_script }}"
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
       with:
