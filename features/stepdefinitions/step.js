@@ -28,7 +28,7 @@ Then('verify the selected {string} displayed and checkout', async function (sele
     await cartpagepg.NavigateToChechOut()
 
 })
-
+//sample
 When('enter the details and place the order after verify {string}', { timeout: 100 * 1000 }, async function (username) {
 
     const checkoutpg = this.pomanage.getCheckoutPage()
