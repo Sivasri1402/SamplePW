@@ -1,0 +1,27 @@
+{
+  "name": "playwrightautomationsession2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "regression": "npx playwright test clientapppofixture.spec.js",
+    "webtest": "npx playwright test --grep=@web",
+    "apitest": "npx playwright test --grep=@API",
+    "runonlyweb": "npx playwright test --grep=@web --grep-invert=@API",
+    "runwebapi": "npx playwright test --grep=@API@web",
+    "runinchromium": "npx playwright test clientapppofixture.spec.js --config=playwright.configcustom.js --project=chromiumexecution",
+    "cucumberregression": "npx cucumber-js --tags=@Regression --retry=1 --exit --format=json:cucumberreport.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "allure-playwright": "^3.16.0",
+    "exceljs": "^4.4.0"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^13.3.0"
+  }
+}

@@ -1,0 +1,60 @@
+<testsuites id="" name="" tests="2" failures="0" skipped="0" errors="1" time="36.934829">
+<testsuite name="hidden.spec.js" timestamp="2026-12-16T08:26:30.200Z" hostname="" tests="2" failures="0" skipped="0" time="34.892" errors="1">
+<testcase name="@web alert" classname="hidden.spec.js" time="3.848">
+<system-out>
+<![CDATA[Hello , share this practice page and share your knowledge
+alert
+
+[[ATTACHMENT|test-results\hidden--web-alert\test-finished-1.png]]
+
+[[ATTACHMENT|test-results\hidden--web-alert\trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="@web confirm" classname="hidden.spec.js" time="31.044">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\hidden--web-confirm\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\hidden--web-confirm\error-context.md]]
+
+[[ATTACHMENT|test-results\hidden--web-confirm\trace.zip]]
+]]>
+</system-out>
+<error message="Test timeout of 30000ms exceeded." type="Error">
+<![CDATA[  hidden.spec.js:39:1 › @web confirm ───────────────────────────────────────────────────────────────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for locator('#confirfmbtn')
+
+
+      51 |     })
+      52 |
+    > 53 |     await page.locator("#confirfmbtn").click()
+         |                                        ^
+      54 | })
+      55 |
+      56 |
+        at D:\PlaywrightAutomationSession2\tests\hidden.spec.js:53:40
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\hidden--web-confirm\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\hidden--web-confirm\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\test-results\hidden--web-confirm\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\test-results\hidden--web-confirm\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+</testsuites>

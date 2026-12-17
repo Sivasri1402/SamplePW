@@ -1,0 +1,208 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "validatoion-of-shop-page;place-the-order-in-ecommerce-website",
+        "keyword": "Scenario Outline",
+        "line": 13,
+        "name": "Place the order in ecommerce website",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1111089400
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2788969699
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "login ecom application with \"sivaaagowtham6166@gmail.com\" and \"Abcd@123456166\"",
+            "match": {
+              "location": "features\\stepdefinitions\\step.js:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1277616099
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "select the \"iphone 14 pro\" and add to the cart",
+            "match": {
+              "location": "features\\stepdefinitions\\step.js:18"
+            }
+          },
+          {
+            "result": {
+              "status": "failed",
+              "duration": 5124564300,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (D:\\PlaywrightAutomationSession2\\node_modules\\@cucumber\\cucumber\\lib\\time.js:31:20)\n    at listOnTimeout (node:internal/timers:685:17)\n    at process.processTimers (node:internal/timers:618:7)"
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "verify the selected \"iphone 14 pro\" displayed and checkout",
+            "match": {
+              "location": "features\\stepdefinitions\\step.js:25"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "enter the details and place the order after verify \"sivaaagowtham6166@gmail.com\"",
+            "match": {
+              "location": "features\\stepdefinitions\\step.js:32"
+            }
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "verify the order displayed with selected \"iphone 14 pro\" in Order",
+            "match": {
+              "location": "features\\stepdefinitions\\step.js:39"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 259500
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regression",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "validatoion-of-shop-page;place-the-order-in-ecommerce-website",
+        "keyword": "Scenario Outline",
+        "line": 14,
+        "name": "Place the order in ecommerce website",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1219414600
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2245726299
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "login ecom application with \"sivagowthi@gmail.com\" and \"Abcd@123456\"",
+            "match": {
+              "location": "features\\stepdefinitions\\step.js:7"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2714390699
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "select the \"ZARA COAT 3\" and add to the cart",
+            "match": {
+              "location": "features\\stepdefinitions\\step.js:18"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 154710798
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 7,
+            "name": "verify the selected \"ZARA COAT 3\" displayed and checkout",
+            "match": {
+              "location": "features\\stepdefinitions\\step.js:25"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4923264598
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "enter the details and place the order after verify \"sivagowthi@gmail.com\"",
+            "match": {
+              "location": "features\\stepdefinitions\\step.js:32"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 639550599
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "verify the order displayed with selected \"ZARA COAT 3\" in Order",
+            "match": {
+              "location": "features\\stepdefinitions\\step.js:39"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 255299
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Regression",
+            "line": 3
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "validatoion-of-shop-page",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Validatoion of Shop page",
+    "tags": [],
+    "uri": "features\\shoppage.feature"
+  }
+]

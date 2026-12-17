@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2258","usingbrowserfixture","","2026-12-16","passed","2026-12-16","","uibasics.spec.js","",""
+"","5956","@web alert","","2026-12-16","passed","2026-12-16","","hidden.spec.js","",""
+"","5164","usingpagefixture","","2026-12-16","passed","2026-12-16","","uibasics.spec.js","",""
+"","31319","@web confirm","","2026-12-16","broken","2026-12-16","","hidden.spec.js","",""
